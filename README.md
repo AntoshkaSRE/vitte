@@ -92,7 +92,9 @@ python -m pytest -q                 # 172 автотеста
 python tools/load_test.py 10 30     # нагрузочный тест при запущенном приложении
 ```
 
-Документация по тестированию: `docs/test-plan.md`, `docs/test-cases.md`, `docs/bug-reports.md`.
+Документация по тестированию: `docs/test-plan.md`, `docs/test-cases.md`, `docs/bug-reports.md`,
+кроссбраузерная проверка (Chrome, Edge, Firefox) – `docs/cross-browser.md`.
+Макет интерфейса и диаграмма логики переходов – `docs/diagrams/wireframe.png`, `docs/diagrams/user_flow.png`.
 
 ## Размещение на бесплатном хостинге
 
